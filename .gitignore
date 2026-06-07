@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+env/
+venv/
+.venv/
+
+# Database
+db.sqlite3
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# Migrations (optional)
+# */migrations/*
+# !*/migrations/__init__.py
+
+# OS
+.DS_Store
+Thumbs.db
